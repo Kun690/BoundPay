@@ -1,0 +1,85 @@
+{
+  "chainId": 84532,
+  "finalizedBlock": "62446824",
+  "finalizedHash": "0x17eb7a93de975cd651f166d51964806017f86cdcf79b6c546763b1cd958a0928",
+  "transactions": {
+    "topUp": {
+      "hash": "0x18e4f18110795cbfd534650ead39b07248f0f561b531c7359755dfedfe51da1a",
+      "block": "62446054",
+      "blockHash": "0x0271ffa3f089f2d7ee4109e835f59e5abda24905642c44f79b6c546c56f2d3c4",
+      "status": "success"
+    },
+    "rejectedDetail": {
+      "hash": "0x3a88ed71e3e8c0dae222c3fc75446ef957d9b1e263381adbd73b0a9bcfc4a5b8",
+      "block": "62446076",
+      "blockHash": "0xea7c37724778b9c8b127ff345def4bf7760701c1899db68a4508ce633596e4db",
+      "status": "reverted"
+    },
+    "repeatAcceptance": {
+      "hash": "0x508c869fba46a195dfe8b42f9b9b0ece891cbdf3eee29b304a43071950328bdb",
+      "block": "62446097",
+      "blockHash": "0xd44a8d09ea0be5a12500861ffc6c19661a542e0a8e6d243f0a794de95972ac78",
+      "status": "success"
+    }
+  },
+  "revocationAuthorization": {
+    "digest": "0xce3dc36573d8745ea6624972e6c5bd9887b9253e4e82d8467b9b29c4ee7937fe",
+    "signature": "0x00000000000000000000000000000000000000000000000000000000006b02ffa29edbff59165f5128cc3a1d6081ea63e17d632d50ad363690017a828a48b9150a1575262b96e5e98179410b8e8b49e3135d4b94f5a94d1ba4c8b3bed104150d7e1b",
+    "validBefore": "1795358626",
+    "validatedAt": "62182917"
+  },
+  "recovery": {
+    "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+    "originalPayment": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+    "content": "0x623adf537e5255e6e14752d8a0d7101ef5a6cd80d0f27beeb0feaad4d3899ec8",
+    "states": [
+      "checking",
+      "awaiting_delivery",
+      "delivered"
+    ],
+    "unpaidControl": "unsettled",
+    "anonymousHttpStatus": 403,
+    "recoveredAfterRestart": true,
+    "addedFeeMicroUSDC": "0",
+    "before": {
+      "block": "62446824",
+      "budget": [
+        "6000",
+        "6000",
+        "0"
+      ],
+      "balance": "0",
+      "blockHash": "0x17eb7a93de975cd651f166d51964806017f86cdcf79b6c546763b1cd958a0928"
+    },
+    "after": {
+      "block": "62446824",
+      "budget": [
+        "6000",
+        "6000",
+        "0"
+      ],
+      "balance": "0",
+      "blockHash": "0x17eb7a93de975cd651f166d51964806017f86cdcf79b6c546763b1cd958a0928"
+    }
+  },
+  "finance": {
+    "before-recovery": {
+      "settlementCount": 5,
+      "spentMicroUSDC": "9000",
+      "pending": 1,
+      "originalPayment": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+      "matched": "matched",
+      "duplicate": "already_allocated",
+      "realShortfall": "-10000"
+    },
+    "after-recovery": {
+      "settlementCount": 5,
+      "spentMicroUSDC": "9000",
+      "pending": 0,
+      "originalPayment": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+      "matched": "matched",
+      "duplicate": "already_allocated",
+      "realShortfall": "-10000"
+    }
+  }
+}

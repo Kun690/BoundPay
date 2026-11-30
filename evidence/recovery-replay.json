@@ -1,0 +1,60 @@
+{
+  "method": "Replay of two pending rows in a separate SQLite database. One uses a recorded payment; the control nonce was never signed. No new transaction.",
+  "observations": [
+    {
+      "label": "paid / missing receipt",
+      "observedAt": "2026-11-18T09:34:34.321Z",
+      "lookupMs": 1208,
+      "state": "held",
+      "reason": "nonce_consumed_need_receipt",
+      "knownTransaction": null,
+      "validBefore": 1794994208,
+      "proof": {
+        "network": "eip155:84532",
+        "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "nonce": "0x2102e57184798f478c6eaad460ab2ed375b5fb52d5039699c48ec628887e0a8b",
+        "used": true,
+        "block": "60357550",
+        "blockHash": "0x2e9409ac9769ed383352724b46cb88fda32059343d43af04923eec2cb0bd0387",
+        "timestamp": 1794993378
+      }
+    },
+    {
+      "label": "paid / matching receipt",
+      "observedAt": "2026-11-18T09:34:34.869Z",
+      "lookupMs": 546,
+      "state": "confirmed",
+      "proof": {
+        "transaction": "0x025a7325c7638dad76b87d3d5f4387476c80148f127714820ddd441e350ae3ff",
+        "network": "eip155:84532",
+        "block": "60352712",
+        "blockHash": "0xf0a6e2b826d3368f1c6472d04a18fe784ae18dc118d848a9bd037367f4349220",
+        "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "merchant": "0x8219027138485FA15f9e22B5557E87d13847752d",
+        "amount": "1000",
+        "authorizationNonce": "0x2102e57184798f478c6eaad460ab2ed375b5fb52d5039699c48ec628887e0a8b"
+      }
+    },
+    {
+      "label": "expired unused control",
+      "observedAt": "2026-11-18T09:34:35.695Z",
+      "lookupMs": 826,
+      "state": "released",
+      "validBefore": 1794993318,
+      "proof": {
+        "network": "eip155:84532",
+        "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "nonce": "0xe8e8361d6081f528cf6b8bdc136e554ab16077e457d8d9621a97e2f21d6c39d5",
+        "used": false,
+        "block": "60357550",
+        "blockHash": "0x2e9409ac9769ed383352724b46cb88fda32059343d43af04923eec2cb0bd0387",
+        "timestamp": 1794993378
+      }
+    }
+  ],
+  "finalizedHeadAgeSecondsAtStart": 1095,
+  "note": "Lookup times are RPC wall time on an old payment. Head age is one sample of finality lag. Neither quantity is end-to-end recovery time for a newly lost reply."
+}

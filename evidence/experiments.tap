@@ -1,0 +1,157 @@
+TAP version 13
+# Subtest: BoundPay HTTP policy experiments (offline settlement)
+    # Subtest: unpaid request returns 402 and the advertised exact price
+    ok 1 - unpaid request returns 402 and the advertised exact price
+      ---
+      duration_ms: 20.8426
+      type: 'test'
+      ...
+    # Subtest: signed agent request buys a transfer summary through the payment gateway
+    ok 2 - signed agent request buys a transfer summary through the payment gateway
+      ---
+      duration_ms: 61.6703
+      type: 'test'
+      ...
+    # Subtest: valid agent asks for expensive transfer_audit and is refused at the per-call cap
+    ok 3 - valid agent asks for expensive transfer_audit and is refused at the per-call cap
+      ---
+      duration_ms: 27.6774
+      type: 'test'
+      ...
+    # Subtest: model tool call uses the same signed payment gateway
+    ok 4 - model tool call uses the same signed payment gateway
+      ---
+      duration_ms: 49.5902
+      type: 'test'
+      ...
+    # Subtest: invalid, incomplete or unavailable model output creates no charge
+    ok 5 - invalid, incomplete or unavailable model output creates no charge
+      ---
+      duration_ms: 13.2413
+      type: 'test'
+      ...
+    # Subtest: model explanation failure preserves the completed payment without retrying it
+    ok 6 - model explanation failure preserves the completed payment without retrying it
+      ---
+      duration_ms: 47.7006
+      type: 'test'
+      ...
+    # Subtest: two payments reach the exact cumulative cap, third is refused
+    ok 7 - two payments reach the exact cumulative cap, third is refused
+      ---
+      duration_ms: 95.5934
+      type: 'test'
+      ...
+    # Subtest: standing grant expires at its signed second
+    ok 8 - standing grant expires at its signed second
+      ---
+      duration_ms: 23.7473
+      type: 'test'
+      ...
+    # Subtest: principal revocation survives a broker restart and duplicate enrolment
+    ok 9 - principal revocation survives a broker restart and duplicate enrolment
+      ---
+      duration_ms: 51.3726
+      type: 'test'
+      ...
+    # Subtest: agent key cannot widen the tool scope or revoke as principal
+    ok 10 - agent key cannot widen the tool scope or revoke as principal
+      ---
+      duration_ms: 34.7847
+      type: 'test'
+      ...
+    # Subtest: a different test identity cannot use the grant
+    ok 11 - a different test identity cannot use the grant
+      ---
+      duration_ms: 24.194
+      type: 'test'
+      ...
+    # Subtest: altered mandate, other domain and untrusted issuer fail enrolment
+    ok 12 - altered mandate, other domain and untrusted issuer fail enrolment
+      ---
+      duration_ms: 36.7862
+      type: 'test'
+      ...
+    # Subtest: replayed request id consumes budget only once
+    ok 13 - replayed request id consumes budget only once
+      ---
+      duration_ms: 57.9868
+      type: 'test'
+      ...
+    # Subtest: eight concurrent valid requests share the remaining single-call allowance
+    ok 14 - eight concurrent valid requests share the remaining single-call allowance
+      ---
+      duration_ms: 134.2772
+      type: 'test'
+      ...
+    # Subtest: changed quote is rejected before reservation
+    ok 15 - changed quote is rejected before reservation
+      ---
+      duration_ms: 28.6301
+      type: 'test'
+      ...
+# Reserved payment unresolved: merchant_http_503
+    # Subtest: lost settlement response retains its reservation across restart
+    ok 16 - lost settlement response retains its reservation across restart
+      ---
+      duration_ms: 52.3696
+      type: 'test'
+      ...
+# Reserved payment unresolved: merchant_http_503
+    # Subtest: expired unused nonce restores exactly one allowance; late replies and replay cannot change it
+    ok 17 - expired unused nonce restores exactly one allowance; late replies and replay cannot change it
+      ---
+      duration_ms: 165.4309
+      type: 'test'
+      ...
+    # Subtest: legacy pending rows wait for mandate expiry; RPC failure preserves reservation
+    ok 18 - legacy pending rows wait for mandate expiry; RPC failure preserves reservation
+      ---
+      duration_ms: 68.6283
+      type: 'test'
+      ...
+    # Subtest: receipt attribution accepts matching token events and holds ambiguous batched payments
+    ok 19 - receipt attribution accepts matching token events and holds ambiguous batched payments
+      ---
+      duration_ms: 1.9963
+      type: 'test'
+      ...
+    # Subtest: ten identical purchases require ten per-purchase grants or one task grant
+    ok 20 - ten identical purchases require ten per-purchase grants or one task grant
+      ---
+      duration_ms: 790.5157
+      type: 'test'
+      ...
+    # Subtest: decision and access records distinguish settlement, refusal and audit reads
+    ok 21 - decision and access records distinguish settlement, refusal and audit reads
+      ---
+      duration_ms: 9.2757
+      type: 'test'
+      ...
+    # Subtest: operator reads are audited and retention prunes only old run records
+    ok 22 - operator reads are audited and retention prunes only old run records
+      ---
+      duration_ms: 75.7102
+      type: 'test'
+      ...
+    # Subtest: retention removes expired operational records after the grace period
+    ok 23 - retention removes expired operational records after the grace period
+      ---
+      duration_ms: 30.631
+      type: 'test'
+      ...
+    1..23
+ok 1 - BoundPay HTTP policy experiments (offline settlement)
+  ---
+  duration_ms: 2023.5237
+  type: 'test'
+  ...
+1..1
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3444.486

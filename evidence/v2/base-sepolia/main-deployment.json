@@ -1,0 +1,90 @@
+{
+  "manifest": {
+    "chainId": 84532,
+    "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+    "origin": "http://127.0.0.1:4779",
+    "startBlock": "62181780",
+    "deployment": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+    "version": 2
+  },
+  "deployer": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+  "initCodeHash": "0xc9e283b488f19b79fdb8a085f5e39ef9a5e534e09d7e8ae1514685bd2e0c6d0b",
+  "runtimeCodeHash": "0x25ff43c27f54c33b1b8a9f98ebe529e5871260e1d186a8dc37c684195634c19d",
+  "constructorTerms": {
+    "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+    "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+    "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+    "sourceChain": "84532",
+    "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+    "service": "0xf1a87f77c8bb0411414fc4ceacc8f927bf8e0c54f59ef195cfc7dbf597bda385",
+    "expires": "1795963021",
+    "hardLimit": "6000",
+    "perCall": "5000",
+    "initial": "1000",
+    "afterSummary": "5000",
+    "allowedProducts": 3
+  },
+  "fees": [
+    "1000",
+    "5000"
+  ],
+  "opening": {
+    "network": 84532,
+    "walletVersion": 2,
+    "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+    "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+    "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+    "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+    "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+    "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+    "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+    "block": "62181780",
+    "blockHash": "0xd92c171df4484f076dd77efac30695620db440c5015eccc716e177fcdd3e4ff8",
+    "unit": "micro-USDC",
+    "initial": "1000",
+    "afterSummary": "5000",
+    "productsInScope": [
+      "transfer_summary",
+      "transfer_audit"
+    ],
+    "hardLimit": "6000",
+    "perCall": "5000",
+    "expires": "1795963021",
+    "revoked": false,
+    "reviewLimit": "6000",
+    "currentLimit": "1000",
+    "spent": "0",
+    "available": "1000",
+    "tokenBalance": "0",
+    "spendableNow": "0",
+    "lifecycle": [
+      {
+        "event": "Authorized",
+        "block": "62181780",
+        "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+        "fields": {
+          "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+          "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+          "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+          "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "product": "transfer_summary",
+        "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+        "fee": "1000",
+        "paid": false,
+        "payment": null
+      },
+      {
+        "product": "transfer_audit",
+        "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+        "fee": "5000",
+        "paid": false,
+        "payment": null
+      }
+    ]
+  }
+}

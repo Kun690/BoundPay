@@ -1,0 +1,30 @@
+{
+  "network": 84532,
+  "observedFinalizedBlock": "62188763",
+  "mainWallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+  "summary": {
+    "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+    "block": "62182142",
+    "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+  },
+  "summaryCostTestUsdc": "0.001",
+  "addedCostAfterRecoveryTestUsdc": "0",
+  "allowanceBeforeAcceptanceTestUsdc": "0",
+  "revocationWallet": "0x107D41ab911929Af5c1E4400CCa69C6332e9d596",
+  "revocationTransaction": "0xbbc2a7e2dc75b1e304034ebe2666a2970d8960cf432cd856b5f1f987c1b80026",
+  "revocationBlock": "62182993",
+  "beforeAndAfterSignatureChecks": [
+    "0x1626ba7e",
+    "0xffffffff"
+  ],
+  "revocationCostTestUsdc": "0",
+  "acceptanceTransaction": "0xdc1b34b010db9c633ec51489f5eef471a9b87e481a143ba9c0ba7f7aa4361749",
+  "acceptanceBlock": "62188232",
+  "allowanceAfterAcceptanceTestUsdc": "0.005",
+  "detail": {
+    "transaction": "0xd9439f56f306c24236f56de8526d8a46322251b0d51a62fcc7ba41325572c0d1",
+    "block": "62188538",
+    "blockHash": "0x13e43192e8786dcf8a1e24f0e6f4e462cd003450f65f2ebda242ab3e7f2d9f2b"
+  },
+  "totalTestUsdc": "0.006"
+}

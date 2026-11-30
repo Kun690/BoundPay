@@ -1,0 +1,11 @@
+{
+  "reference": "SAMPLE-ROUNDTRIP-001",
+  "chainId": 84532,
+  "transaction": "0x1805fa97b25cf29891358f371ef006472a119725d28b1e43ba979b35d84ac1d6",
+  "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+  "payer": "0xc7c611680eBDCe0Bd521cE57493209A65deFCf8c",
+  "payee": "0x7fcf498147db83ed137Bd4F754566C99596a8967",
+  "amountUSDC": "196.355427",
+  "allowDetailed": true,
+  "instruction": "Identify a retained payment to the payee. Escalate only when line items can resolve the invoice."
+}

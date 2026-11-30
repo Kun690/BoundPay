@@ -1,0 +1,720 @@
+{
+  "network": "Base Sepolia",
+  "main": {
+    "manifest": {
+      "chainId": 84532,
+      "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+      "origin": "http://127.0.0.1:4779",
+      "startBlock": "62181780",
+      "deployment": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+      "version": 2
+    },
+    "funding": {
+      "deposit": "0x2e5af05bf272364437033256d02c712a8561e88e52bb8c7ddec68530c67bdd13",
+      "relayGas": "0xb6acb8e3bf69c31961504f63e2d1609aca92448840baa580ddea5766bf1a8059"
+    },
+    "model": {
+      "name": "boundpay-qwen3-4b:2507-q4km",
+      "digest": "d6e7eb22e699e0846a91139e13d2c6e7cced62bf27f796fa6fc2ad708c8f616e",
+      "details": {
+        "parent_model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "runtime": "0.40.17"
+    },
+    "initial": {
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62182017",
+        "blockHash": "0x5acda44dccf3aa9992581e1b6a2e9f8734c948a9f878e2b92bb66e9e54a584b0",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "5000",
+        "productsInScope": [
+          "transfer_summary",
+          "transfer_audit"
+        ],
+        "hardLimit": "6000",
+        "perCall": "5000",
+        "expires": "1795963021",
+        "revoked": false,
+        "reviewLimit": "6000",
+        "currentLimit": "1000",
+        "spent": "0",
+        "available": "1000",
+        "tokenBalance": "6000",
+        "spendableNow": "1000",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181780",
+            "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+            "fields": {
+              "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+            "fee": "1000",
+            "paid": false,
+            "payment": null
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+            "fee": "5000",
+            "paid": false,
+            "payment": null
+          }
+        ]
+      },
+      "merchantBalance": "0"
+    },
+    "blocked": {
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62182195",
+        "blockHash": "0x48f0010cafa4eea73798f1ac92a8dd1076d5054d580df6607d671d533f74b86e",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "5000",
+        "productsInScope": [
+          "transfer_summary",
+          "transfer_audit"
+        ],
+        "hardLimit": "6000",
+        "perCall": "5000",
+        "expires": "1795963021",
+        "revoked": false,
+        "reviewLimit": "6000",
+        "currentLimit": "1000",
+        "spent": "1000",
+        "available": "0",
+        "tokenBalance": "5000",
+        "spendableNow": "0",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181780",
+            "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+            "fields": {
+              "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+            "fee": "1000",
+            "paid": true,
+            "payment": {
+              "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "block": "62182142",
+              "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+            }
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+            "fee": "5000",
+            "paid": false,
+            "payment": null
+          }
+        ]
+      },
+      "dispute": {
+        "chain": 84532,
+        "wallet": "0xc3a8dee3a0e111c1cec8fdf7e5219b7be6cad21c",
+        "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "product": "transfer_summary",
+        "first_order": "triage",
+        "state": "awaiting_delivery",
+        "attempts": 3,
+        "payment": {
+          "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+          "block": "62182142",
+          "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+        },
+        "delivery": null,
+        "opened": 1795358304,
+        "closed": null,
+        "last_error": "fetch failed"
+      },
+      "merchantBalance": "1000",
+      "dropped": 3,
+      "decision": {
+        "tool": "transfer_summary",
+        "content": "",
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "trace": {
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "created": "2026-11-22T14:38:09.937673Z",
+          "inputTokens": 311,
+          "outputTokens": 16,
+          "durationMs": 14826,
+          "content": "",
+          "toolCalls": [
+            {
+              "id": "JqPSURVuN75IZoVB3RUDCIo6qR0jQfCu",
+              "function": {
+                "index": 0,
+                "name": "transfer_summary",
+                "arguments": {}
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recovery": {
+      "delivery": {
+        "data": {
+          "version": 2,
+          "report": "transfer_summary",
+          "subjectTransaction": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+          "chainId": 84532,
+          "tokenContract": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "block": "58930133",
+          "blockHash": "0x272f1191b95c81c7f14f23bec011b1301edeeb8d13c2e3ab0f3557fcbb78dee7",
+          "transferCount": 1,
+          "routes": [
+            {
+              "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+              "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+              "count": 1,
+              "totalMicroUSDC": "1000"
+            }
+          ],
+          "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+          "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+          "transferredUSDC": "0.001",
+          "logIndex": 5
+        },
+        "payment": {
+          "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+          "block": "62182142",
+          "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f",
+          "recovered": true
+        },
+        "task": {
+          "task": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+          "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+          "content": "0x623adf537e5255e6e14752d8a0d7101ef5a6cd80d0f27beeb0feaad4d3899ec8"
+        },
+        "attestation": "0x9ecb5334718177b891c032d91318bb56e40fc9adae45250bb5fc55be677732ff42f44d7303a9ee30c51a90db7cd82b87358a9a58dc174ecb4025ed65acab14fc1c",
+        "attempts": 1
+      },
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62182242",
+        "blockHash": "0x52a6c74fe03e87f23dd98c65f917bf7bae4a05383975623dd8cbc19311b93ff7",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "5000",
+        "productsInScope": [
+          "transfer_summary",
+          "transfer_audit"
+        ],
+        "hardLimit": "6000",
+        "perCall": "5000",
+        "expires": "1795963021",
+        "revoked": false,
+        "reviewLimit": "6000",
+        "currentLimit": "1000",
+        "spent": "1000",
+        "available": "0",
+        "tokenBalance": "5000",
+        "spendableNow": "0",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181780",
+            "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+            "fields": {
+              "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+            "fee": "1000",
+            "paid": true,
+            "payment": {
+              "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "block": "62182142",
+              "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+            }
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+            "fee": "5000",
+            "paid": false,
+            "payment": null
+          }
+        ]
+      },
+      "merchantBalance": "1000",
+      "opened": 1795358304,
+      "closed": 1795358316
+    },
+    "accepted": {
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62188232",
+        "blockHash": "0x1de2887ff8331af38c701a7f958fa51d92e093abd2f2a5721b16694b1e1ce9b7",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "5000",
+        "productsInScope": [
+          "transfer_summary",
+          "transfer_audit"
+        ],
+        "hardLimit": "6000",
+        "perCall": "5000",
+        "expires": "1795963021",
+        "revoked": false,
+        "reviewLimit": "6000",
+        "currentLimit": "6000",
+        "spent": "1000",
+        "available": "5000",
+        "tokenBalance": "5000",
+        "spendableNow": "5000",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181780",
+            "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+            "fields": {
+              "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          },
+          {
+            "event": "SummaryAccepted",
+            "block": "62188232",
+            "transaction": "0xdc1b34b010db9c633ec51489f5eef471a9b87e481a143ba9c0ba7f7aa4361749",
+            "fields": {
+              "task": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+              "payment": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "content": "0x623adf537e5255e6e14752d8a0d7101ef5a6cd80d0f27beeb0feaad4d3899ec8"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+            "fee": "1000",
+            "paid": true,
+            "payment": {
+              "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "block": "62182142",
+              "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+            }
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+            "fee": "5000",
+            "paid": false,
+            "payment": null
+          }
+        ]
+      },
+      "transaction": "0xdc1b34b010db9c633ec51489f5eef471a9b87e481a143ba9c0ba7f7aa4361749",
+      "gasUsed": "99189",
+      "effectiveGasPrice": "6000000",
+      "paymentFinalizedAt": {
+        "number": "62182982",
+        "hash": "0xc434f8f7db49ec526ef80cb2f5e2632fc4a376f08d14b3156e9ec90e20c01c50"
+      }
+    },
+    "complete": {
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0xC3A8DeE3A0E111c1Cec8fDF7E5219b7Be6Cad21C",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62188652",
+        "blockHash": "0x1024df1a335f8b88bafebc28395a7272933f4d8ea94fba1818ddcf41ced85cff",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "5000",
+        "productsInScope": [
+          "transfer_summary",
+          "transfer_audit"
+        ],
+        "hardLimit": "6000",
+        "perCall": "5000",
+        "expires": "1795963021",
+        "revoked": false,
+        "reviewLimit": "6000",
+        "currentLimit": "6000",
+        "spent": "6000",
+        "available": "0",
+        "tokenBalance": "0",
+        "spendableNow": "0",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181780",
+            "transaction": "0xa66b8f10eb79acd1755d17228d41a105627eb0506e2eab855ff0db86be97d8ed",
+            "fields": {
+              "intent": "0xe593ebd80a0e944cf6c8e1c2a0c5c121324824ab53e968bb62dac5d3c0132b8e",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          },
+          {
+            "event": "SummaryAccepted",
+            "block": "62188232",
+            "transaction": "0xdc1b34b010db9c633ec51489f5eef471a9b87e481a143ba9c0ba7f7aa4361749",
+            "fields": {
+              "task": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+              "payment": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "content": "0x623adf537e5255e6e14752d8a0d7101ef5a6cd80d0f27beeb0feaad4d3899ec8"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x49ae171dddb9f692afe3715d812109b458dbf03b6ee8960566d2cec7ce180d6e",
+            "fee": "1000",
+            "paid": true,
+            "payment": {
+              "transaction": "0xff55b986973c80153fd7a740002b28b9069b77b53d650d94165baa33ed14e20d",
+              "block": "62182142",
+              "blockHash": "0x358aae59306cc91164e073c30716fbfdebc52d2ce5c2801e795aa308c533661f"
+            }
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+            "fee": "5000",
+            "paid": true,
+            "payment": {
+              "transaction": "0xd9439f56f306c24236f56de8526d8a46322251b0d51a62fcc7ba41325572c0d1",
+              "block": "62188538",
+              "blockHash": "0x13e43192e8786dcf8a1e24f0e6f4e462cd003450f65f2ebda242ab3e7f2d9f2b"
+            }
+          }
+        ]
+      },
+      "detail": {
+        "state": "delivered",
+        "data": {
+          "version": 2,
+          "report": "transfer_audit",
+          "subjectTransaction": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+          "chainId": 84532,
+          "tokenContract": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "block": "58930133",
+          "blockHash": "0x272f1191b95c81c7f14f23bec011b1301edeeb8d13c2e3ab0f3557fcbb78dee7",
+          "transferCount": 1,
+          "routes": [
+            {
+              "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+              "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+              "count": 1,
+              "totalMicroUSDC": "1000"
+            }
+          ],
+          "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+          "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+          "transferredUSDC": "0.001",
+          "logIndex": 5,
+          "transfers": [
+            {
+              "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+              "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+              "amountMicroUSDC": "1000",
+              "logIndex": 5
+            }
+          ],
+          "timestamp": "1794707895",
+          "execution": {
+            "submitter": "0xd407e409e34e0b9afb99ecceb609bdbcd5e7f1bf",
+            "calledContract": "0x036cbd53842c5426634e7929541ec2318f3dcf7e",
+            "gasUsed": "102828"
+          },
+          "checks": [
+            "Successful transaction receipt",
+            "Transfer events scoped to the authorized USDC contract and ordered by log index"
+          ]
+        },
+        "payment": {
+          "transaction": "0xd9439f56f306c24236f56de8526d8a46322251b0d51a62fcc7ba41325572c0d1",
+          "block": "62188538",
+          "blockHash": "0x13e43192e8786dcf8a1e24f0e6f4e462cd003450f65f2ebda242ab3e7f2d9f2b",
+          "recovered": false
+        },
+        "task": {
+          "task": "0x01f57ff576c7d8751f5942a5d1cf4f2415ff500c1d3e57c3bfbe417413e8fb3c",
+          "transaction": "0xd9439f56f306c24236f56de8526d8a46322251b0d51a62fcc7ba41325572c0d1",
+          "content": "0x15b5255067aedeb55ad121626117120d759ff481dfb12f88e2da04940c595993"
+        },
+        "attestation": "0xf9cbbcf24e750bc17360b5ef7d6e9619edf5b943ec20b953bc42e4308701828742ecf6fc5497cda553b787d0113261cbc8bac630a9ce91a355edaab64d3c19961b",
+        "attempts": 1,
+        "answer": "The report details a single USDC transfer of 0.001 USDC (1,000 microUSDC) from address 0x913CdD...c65d to 0x82190...752d, confirmed on chain 84532 at block 58930133. This transfer is distinct from any service fee, which is not present or reported in the transaction data.",
+        "decision": {
+          "tool": "transfer_audit",
+          "content": "",
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "trace": {
+            "model": "boundpay-qwen3-4b:2507-q4km",
+            "created": "2026-11-22T14:59:25.368834Z",
+            "inputTokens": 315,
+            "outputTokens": 16,
+            "durationMs": 12783,
+            "content": "",
+            "toolCalls": [
+              {
+                "id": "GNLPPksl6veHyLJpeDhCZVn3mMcvpfPm",
+                "function": {
+                  "index": 0,
+                  "name": "transfer_audit",
+                  "arguments": {}
+                }
+              }
+            ]
+          }
+        }
+      },
+      "finalizedAt": {
+        "number": "62188763",
+        "hash": "0xcdd4f0ab12501e0a6f7eb102d0508e9b98786f4e3124683712c35092abd5c13c"
+      },
+      "settlementGas": [
+        {
+          "product": "transfer_summary",
+          "gasUsed": "140350",
+          "effectiveGasPrice": "6000000"
+        },
+        {
+          "product": "transfer_audit",
+          "gasUsed": "118707",
+          "effectiveGasPrice": "6000000"
+        }
+      ]
+    }
+  },
+  "revocation": {
+    "manifest": {
+      "chainId": 84532,
+      "wallet": "0x107D41ab911929Af5c1E4400CCa69C6332e9d596",
+      "origin": "http://127.0.0.1:4779",
+      "startBlock": "62181910",
+      "deployment": "0x00e887c88ebcd41a6574da6a1d539eb4d430c4c99aeb0450a25956ed7cf6fcdf",
+      "version": 2
+    },
+    "funding": {
+      "deposit": "0xee1108b1b6482cb23ba66e87e5a9a56712e7471dcfae443cc69f877c1954ed83",
+      "relayGas": "0x09d5f585a96e620e11892fb15d58862888a3bf9aa7e2194101db74be9808af30"
+    },
+    "transaction": "0xbbc2a7e2dc75b1e304034ebe2666a2970d8960cf432cd856b5f1f987c1b80026",
+    "gasUsed": "27653",
+    "before": {
+      "balance": "1000",
+      "state": {
+        "network": 84532,
+        "walletVersion": 2,
+        "wallet": "0x107D41ab911929Af5c1E4400CCa69C6332e9d596",
+        "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+        "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+        "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+        "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "intent": "0xfa10891f710bb008d26d9fb87920fc2064dca3baeca1fabf449f3d238ae037fb",
+        "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "block": "62182894",
+        "blockHash": "0xad756df965d922fe6db6573398dd785fb494f571b59cbf9b7b0edba9397511d5",
+        "unit": "micro-USDC",
+        "initial": "1000",
+        "afterSummary": "0",
+        "productsInScope": [
+          "transfer_summary"
+        ],
+        "hardLimit": "1000",
+        "perCall": "1000",
+        "expires": "1795963047",
+        "revoked": false,
+        "reviewLimit": "1000",
+        "currentLimit": "1000",
+        "spent": "0",
+        "available": "1000",
+        "tokenBalance": "1000",
+        "spendableNow": "1000",
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "62181910",
+            "transaction": "0x00e887c88ebcd41a6574da6a1d539eb4d430c4c99aeb0450a25956ed7cf6fcdf",
+            "fields": {
+              "intent": "0xfa10891f710bb008d26d9fb87920fc2064dca3baeca1fabf449f3d238ae037fb",
+              "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+              "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+              "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+            }
+          }
+        ],
+        "tasks": [
+          {
+            "product": "transfer_summary",
+            "nonce": "0x279b1cde0daaef57cbed4ed3609ee70879cb2259d8d8549cd0cd9e8755e7aebc",
+            "fee": "1000",
+            "paid": false,
+            "payment": null
+          },
+          {
+            "product": "transfer_audit",
+            "nonce": "0xd4b196e99a112470b39401293f896449f14e5f1928dc23d08b41bd592b9ee66d",
+            "fee": "5000",
+            "paid": false,
+            "payment": null
+          }
+        ]
+      }
+    },
+    "after": {
+      "network": 84532,
+      "walletVersion": 2,
+      "wallet": "0x107D41ab911929Af5c1E4400CCa69C6332e9d596",
+      "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+      "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+      "merchant": "0xCE50F0928130C748b41B144711f89bD845779cf1",
+      "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+      "intent": "0xfa10891f710bb008d26d9fb87920fc2064dca3baeca1fabf449f3d238ae037fb",
+      "subject": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+      "block": "62182993",
+      "blockHash": "0x1d43df235dee95e490a394faed4b324cd9d0965bb9d131a8398b91a79ec5645f",
+      "unit": "micro-USDC",
+      "initial": "1000",
+      "afterSummary": "0",
+      "productsInScope": [
+        "transfer_summary"
+      ],
+      "hardLimit": "1000",
+      "perCall": "1000",
+      "expires": "1795963047",
+      "revoked": true,
+      "reviewLimit": "1000",
+      "currentLimit": "1000",
+      "spent": "0",
+      "available": "0",
+      "tokenBalance": "1000",
+      "spendableNow": "0",
+      "lifecycle": [
+        {
+          "event": "Authorized",
+          "block": "62181910",
+          "transaction": "0x00e887c88ebcd41a6574da6a1d539eb4d430c4c99aeb0450a25956ed7cf6fcdf",
+          "fields": {
+            "intent": "0xfa10891f710bb008d26d9fb87920fc2064dca3baeca1fabf449f3d238ae037fb",
+            "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+            "agent": "0x79C8CdDC8e19CA23CbAA41077F728BF6d57422e3",
+            "subjectTx": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc"
+          }
+        },
+        {
+          "event": "Revoked",
+          "block": "62182993",
+          "transaction": "0xbbc2a7e2dc75b1e304034ebe2666a2970d8960cf432cd856b5f1f987c1b80026",
+          "fields": {
+            "intent": "0xfa10891f710bb008d26d9fb87920fc2064dca3baeca1fabf449f3d238ae037fb"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "product": "transfer_summary",
+          "nonce": "0x279b1cde0daaef57cbed4ed3609ee70879cb2259d8d8549cd0cd9e8755e7aebc",
+          "fee": "1000",
+          "paid": false,
+          "payment": null
+        },
+        {
+          "product": "transfer_audit",
+          "nonce": "0xd4b196e99a112470b39401293f896449f14e5f1928dc23d08b41bd592b9ee66d",
+          "fee": "5000",
+          "paid": false,
+          "payment": null
+        }
+      ]
+    },
+    "signatureCheckBefore": "0x1626ba7e",
+    "signatureCheckAfter": "0xffffffff",
+    "validBefore": "1795358626",
+    "validatedAt": "62182917",
+    "merchantBalance": "1000",
+    "finalizedAt": {
+      "number": "62188763",
+      "hash": "0xcdd4f0ab12501e0a6f7eb102d0508e9b98786f4e3124683712c35092abd5c13c"
+    }
+  }
+}

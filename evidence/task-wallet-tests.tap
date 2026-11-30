@@ -1,0 +1,351 @@
+TAP version 13
+# Subtest: finance receipts count settled fees once across retries, invoice reuse and revocation
+ok 1 - finance receipts count settled fees once across retries, invoice reuse and revocation
+  ---
+  duration_ms: 39.6633
+  type: 'test'
+  ...
+# Subtest: finance export rejects an inconsistent budget or replaced retrieval transaction
+ok 2 - finance export rejects an inconsistent budget or replaced retrieval transaction
+  ---
+  duration_ms: 19.0558
+  type: 'test'
+  ...
+# Subtest: finance export checks the merchant signature and rejects unbacked invoice evidence
+ok 3 - finance export checks the merchant signature and rejects unbacked invoice evidence
+  ---
+  duration_ms: 10.9534
+  type: 'test'
+  ...
+# Subtest: invoice checking, durable fulfillment and merchant routing
+    # Subtest: a concurrent archive commit wins when another worker sees the payment first
+    ok 1 - a concurrent archive commit wins when another worker sees the payment first
+      ---
+      duration_ms: 40.6147
+      type: 'test'
+      ...
+    # Subtest: invalid precision and wrong transaction are rejected before purchase
+    ok 2 - invalid precision and wrong transaction are rejected before purchase
+      ---
+      duration_ms: 4.2319
+      type: 'test'
+      ...
+    # Subtest: summary-only buyer stops on ambiguous batch without spending the audit fee
+    ok 3 - summary-only buyer stops on ambiguous batch without spending the audit fee
+      ---
+      duration_ms: 59.1045
+      type: 'test'
+      ...
+    # Subtest: the signed policy can deny an escalation authorized by the invoice
+    ok 4 - the signed policy can deny an escalation authorized by the invoice
+      ---
+      duration_ms: 26.6941
+      type: 'test'
+      ...
+    # Subtest: unfinalized source produces no credit and the same invoice resumes
+    ok 5 - unfinalized source produces no credit and the same invoice resumes
+      ---
+      duration_ms: 25.9981
+      type: 'test'
+      ...
+    # Subtest: two ledger connections race for the same transfer and one receives the credit
+    ok 6 - two ledger connections race for the same transfer and one receives the credit
+      ---
+      duration_ms: 18.228
+      type: 'test'
+      ...
+    # Subtest: identical payment lines and a missing amount go to review
+    ok 7 - identical payment lines and a missing amount go to review
+      ---
+      duration_ms: 25.7192
+      type: 'test'
+      ...
+    # Subtest: a visible incoming transfer cannot settle an invoice when the payee sends the proceeds back
+    ok 8 - a visible incoming transfer cannot settle an invoice when the payee sends the proceeds back
+      ---
+      duration_ms: 0.3117
+      type: 'test'
+      ...
+    # Subtest: auditing a 401-block history stays within the public provider page limit
+    ok 9 - auditing a 401-block history stays within the public provider page limit
+      ---
+      duration_ms: 3.0463
+      type: 'test'
+      ...
+    # Subtest: a changed source block prevents allocation
+    ok 10 - a changed source block prevents allocation
+      ---
+      duration_ms: 11.7861
+      type: 'test'
+      ...
+    # Subtest: merchant restart replays signed bytes while the source receipt RPC is unavailable
+    ok 11 - merchant restart replays signed bytes while the source receipt RPC is unavailable
+      ---
+      duration_ms: 93.2694
+      type: 'test'
+      ...
+    # Subtest: an operator can export verified invoice receipts with the shop offline
+    ok 12 - an operator can export verified invoice receipts with the shop offline
+      ---
+      duration_ms: 4.4304
+      type: 'test'
+      ...
+    # Subtest: one merchant routes two cases with independent nonces and budgets
+    ok 13 - one merchant routes two cases with independent nonces and budgets
+      ---
+      duration_ms: 67.043
+      type: 'test'
+      ...
+    1..13
+ok 4 - invoice checking, durable fulfillment and merchant routing
+  ---
+  duration_ms: 1139.0079
+  type: 'test'
+  ...
+# Subtest: BoundPay HTTP policy experiments (offline settlement)
+    # Subtest: unpaid request returns 402 and the advertised exact price
+    ok 1 - unpaid request returns 402 and the advertised exact price
+      ---
+      duration_ms: 18.5741
+      type: 'test'
+      ...
+    # Subtest: signed agent request buys a transfer summary through the payment gateway
+    ok 2 - signed agent request buys a transfer summary through the payment gateway
+      ---
+      duration_ms: 68.3576
+      type: 'test'
+      ...
+    # Subtest: valid agent asks for expensive transfer_audit and is refused at the per-call cap
+    ok 3 - valid agent asks for expensive transfer_audit and is refused at the per-call cap
+      ---
+      duration_ms: 32.8717
+      type: 'test'
+      ...
+    # Subtest: model tool call uses the same signed payment gateway
+    ok 4 - model tool call uses the same signed payment gateway
+      ---
+      duration_ms: 57.5299
+      type: 'test'
+      ...
+    # Subtest: invalid, incomplete or unavailable model output creates no charge
+    ok 5 - invalid, incomplete or unavailable model output creates no charge
+      ---
+      duration_ms: 16.0219
+      type: 'test'
+      ...
+    # Subtest: model explanation failure preserves the completed payment without retrying it
+    ok 6 - model explanation failure preserves the completed payment without retrying it
+      ---
+      duration_ms: 58.7875
+      type: 'test'
+      ...
+    # Subtest: two payments reach the exact cumulative cap, third is refused
+    ok 7 - two payments reach the exact cumulative cap, third is refused
+      ---
+      duration_ms: 110.2379
+      type: 'test'
+      ...
+    # Subtest: standing grant expires at its signed second
+    ok 8 - standing grant expires at its signed second
+      ---
+      duration_ms: 27.7875
+      type: 'test'
+      ...
+    # Subtest: principal revocation survives a broker restart and duplicate enrolment
+    ok 9 - principal revocation survives a broker restart and duplicate enrolment
+      ---
+      duration_ms: 61.8771
+      type: 'test'
+      ...
+    # Subtest: agent key cannot widen the tool scope or revoke as principal
+    ok 10 - agent key cannot widen the tool scope or revoke as principal
+      ---
+      duration_ms: 47.775
+      type: 'test'
+      ...
+    # Subtest: a different test identity cannot use the grant
+    ok 11 - a different test identity cannot use the grant
+      ---
+      duration_ms: 36.4801
+      type: 'test'
+      ...
+    # Subtest: altered mandate, other domain and untrusted issuer fail enrolment
+    ok 12 - altered mandate, other domain and untrusted issuer fail enrolment
+      ---
+      duration_ms: 53.59
+      type: 'test'
+      ...
+    # Subtest: replayed request id consumes budget only once
+    ok 13 - replayed request id consumes budget only once
+      ---
+      duration_ms: 70.5034
+      type: 'test'
+      ...
+    # Subtest: eight concurrent valid requests share the remaining single-call allowance
+    ok 14 - eight concurrent valid requests share the remaining single-call allowance
+      ---
+      duration_ms: 149.3073
+      type: 'test'
+      ...
+    # Subtest: changed quote is rejected before reservation
+    ok 15 - changed quote is rejected before reservation
+      ---
+      duration_ms: 33.5105
+      type: 'test'
+      ...
+# Reserved payment unresolved: merchant_http_503
+    # Subtest: lost settlement response retains its reservation across restart
+    ok 16 - lost settlement response retains its reservation across restart
+      ---
+      duration_ms: 61.7481
+      type: 'test'
+      ...
+# Reserved payment unresolved: merchant_http_503
+    # Subtest: expired unused nonce restores exactly one allowance; late replies and replay cannot change it
+    ok 17 - expired unused nonce restores exactly one allowance; late replies and replay cannot change it
+      ---
+      duration_ms: 180.6953
+      type: 'test'
+      ...
+    # Subtest: legacy pending rows wait for mandate expiry; RPC failure preserves reservation
+    ok 18 - legacy pending rows wait for mandate expiry; RPC failure preserves reservation
+      ---
+      duration_ms: 71.2948
+      type: 'test'
+      ...
+    # Subtest: receipt attribution accepts matching token events and holds ambiguous batched payments
+    ok 19 - receipt attribution accepts matching token events and holds ambiguous batched payments
+      ---
+      duration_ms: 2.4282
+      type: 'test'
+      ...
+    # Subtest: ten identical purchases require ten per-purchase grants or one task grant
+    ok 20 - ten identical purchases require ten per-purchase grants or one task grant
+      ---
+      duration_ms: 898.6635
+      type: 'test'
+      ...
+    # Subtest: decision and access records distinguish settlement, refusal and audit reads
+    ok 21 - decision and access records distinguish settlement, refusal and audit reads
+      ---
+      duration_ms: 9.6527
+      type: 'test'
+      ...
+    # Subtest: operator reads are audited and retention prunes only old run records
+    ok 22 - operator reads are audited and retention prunes only old run records
+      ---
+      duration_ms: 85.1542
+      type: 'test'
+      ...
+    # Subtest: retention removes expired operational records after the grace period
+    ok 23 - retention removes expired operational records after the grace period
+      ---
+      duration_ms: 32.5388
+      type: 'test'
+      ...
+    1..23
+ok 5 - BoundPay HTTP policy experiments (offline settlement)
+  ---
+  duration_ms: 2324.4902
+  type: 'test'
+  ...
+# Subtest: task wallet, paid API and settlement recovery
+    # Subtest: on-chain intent and signer binding
+    ok 1 - on-chain intent and signer binding
+      ---
+      duration_ms: 6432.8293
+      type: 'test'
+      ...
+    # Subtest: unearned stage and unauthenticated delivery are declined
+    ok 2 - unearned stage and unauthenticated delivery are declined
+      ---
+      duration_ms: 43.9605
+      type: 'test'
+      ...
+    # Subtest: reply lost after settlement; recovery survives full HTTP server restart
+    ok 3 - reply lost after settlement; recovery survives full HTTP server restart
+      ---
+      duration_ms: 35.2369
+      type: 'test'
+      ...
+    # Subtest: an auditor can verify a saved receipt and detect changed report content
+    ok 4 - an auditor can verify a saved receipt and detect changed report content
+      ---
+      duration_ms: 15.0144
+      type: 'test'
+      ...
+    # Subtest: order identity survives buyer restart and cannot switch task or prompt
+    ok 5 - order identity survives buyer restart and cannot switch task or prompt
+      ---
+      duration_ms: 74.0284
+      type: 'test'
+      ...
+    # Subtest: a truncated HTTP body retries with the original task nonce
+    ok 6 - a truncated HTTP body retries with the original task nonce
+      ---
+      duration_ms: 18.1531
+      type: 'test'
+      ...
+    # Subtest: a transient quote outage recovers the existing paid task
+    ok 7 - a transient quote outage recovers the existing paid task
+      ---
+      duration_ms: 9.9407
+      type: 'test'
+      ...
+    # Subtest: live owner budget revision checked on already signed payment
+    ok 8 - live owner budget revision checked on already signed payment
+      ---
+      duration_ms: 2157.6267
+      type: 'test'
+      ...
+    # Subtest: expiry is enforced by the token at execution time
+    ok 9 - expiry is enforced by the token at execution time
+      ---
+      duration_ms: 1055.2895
+      type: 'test'
+      ...
+    # Subtest: three concurrent retries settle the same deliverable once
+    ok 10 - three concurrent retries settle the same deliverable once
+      ---
+      duration_ms: 27.9452
+      type: 'test'
+      ...
+    # Subtest: revoked case retains access to paid task receipts
+    ok 11 - revoked case retains access to paid task receipts
+      ---
+      duration_ms: 11.4576
+      type: 'test'
+      ...
+    # Subtest: unfunded allowance is visible and produces a recoverable funding error
+    ok 12 - unfunded allowance is visible and produces a recoverable funding error
+      ---
+      duration_ms: 31.9022
+      type: 'test'
+      ...
+    # Subtest: a summary-only case rejects an audit even with sufficient funds
+    ok 13 - a summary-only case rejects an audit even with sufficient funds
+      ---
+      duration_ms: 1101.0447
+      type: 'test'
+      ...
+    # Subtest: revocation blocks an outstanding signature before settlement
+    ok 14 - revocation blocks an outstanding signature before settlement
+      ---
+      duration_ms: 1084.5308
+      type: 'test'
+      ...
+    1..14
+ok 6 - task wallet, paid API and settlement recovery
+  ---
+  duration_ms: 12697.3205
+  type: 'test'
+  ...
+1..6
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14823.5

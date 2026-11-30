@@ -1,0 +1,35 @@
+{
+  "name": "boundpay-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node src/chain/invoice-demo.mjs",
+    "demo:policy": "node src/chain/demo.mjs",
+    "case": "node src/chain/cli.mjs",
+    "finance:receipts": "node scripts/export-receipts.mjs",
+    "demo:interim": "node src/demo.mjs",
+    "test:model": "node src/model-experiments.mjs",
+    "test:comparison": "node src/policy-comparison.mjs",
+    "test:recovery": "node src/recovery-replay.mjs",
+    "boundpay": "node src/cli.mjs"
+  },
+  "dependencies": {
+    "@x402/core": "2.31.0",
+    "viem": "2.57.19"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "hardhat": "3.22.0",
+    "solc": "0.8.30"
+  },
+  "overrides": {
+    "solc": {
+      "tmp": "0.2.7"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!src/
+!src/**
+!contracts/
+!contracts/compiled.json
+!evidence/
+!evidence/source-transfer.json

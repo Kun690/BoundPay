@@ -1,0 +1,503 @@
+{
+  "network": "ephemeral local Hardhat EVM",
+  "token": "Lab USDC (six decimals)",
+  "model": {
+    "name": "boundpay-qwen3-4b:2507-q4km",
+    "digest": "d6e7eb22e699e0846a91139e13d2c6e7cced62bf27f796fa6fc2ad708c8f616e",
+    "details": {
+      "parent_model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "runtime": "0.40.13"
+  },
+  "manifest": {
+    "wallet": "0x9491b7dbb64d78d097d5e3456a9419e5cf4ae7b4",
+    "origin": "http://127.0.0.1:4724",
+    "chainId": 31337,
+    "startBlock": "3",
+    "deployment": "0x52200ed49e303a603fcc6f69793dd6d7da62a26973ac99902d9e07814602d891"
+  },
+  "initial": {
+    "network": 31337,
+    "wallet": "0x9491b7dbb64d78d097d5e3456a9419e5cf4ae7b4",
+    "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+    "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+    "merchant": "0x2b16811162Bab03b773B98Ef356D1A502e48A3F9",
+    "token": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+    "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+    "subject": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+    "block": "4",
+    "blockHash": "0xf754619a45ce138771a1ce59af4a05ce33d1277d97c5afa43a23fd01a8a804f6",
+    "unit": "micro-USDC",
+    "initial": "1000",
+    "afterSummary": "5000",
+    "productsInScope": [
+      "transfer_summary",
+      "transfer_audit"
+    ],
+    "hardLimit": "6000",
+    "perCall": "5000",
+    "expires": "1795263160",
+    "revoked": false,
+    "reviewLimit": "6000",
+    "currentLimit": "1000",
+    "spent": "0",
+    "available": "1000",
+    "tokenBalance": "10000",
+    "spendableNow": "1000",
+    "lifecycle": [
+      {
+        "event": "Authorized",
+        "block": "3",
+        "transaction": "0x52200ed49e303a603fcc6f69793dd6d7da62a26973ac99902d9e07814602d891",
+        "fields": {
+          "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+          "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "subjectTx": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75"
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "product": "transfer_summary",
+        "nonce": "0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6",
+        "fee": "1000",
+        "paid": false,
+        "payment": null
+      },
+      {
+        "product": "transfer_audit",
+        "nonce": "0xc68a59a8f5ecf4d993ed8a2da11108f9d143d53d74a5ddaddbfcd1af5c998024",
+        "fee": "5000",
+        "paid": false,
+        "payment": null
+      }
+    ]
+  },
+  "summary": {
+    "state": "delivered",
+    "data": {
+      "version": 2,
+      "report": "transfer_summary",
+      "subjectTransaction": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+      "chainId": 31337,
+      "tokenContract": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+      "block": "2",
+      "blockHash": "0x79215383376b4e538939dacca25dfe5a70f035578ad5593927daec3f5598c708",
+      "transferCount": 1,
+      "routes": [
+        {
+          "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "count": 1,
+          "totalMicroUSDC": "12500000"
+        }
+      ],
+      "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+      "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+      "transferredUSDC": "12.5",
+      "logIndex": 0
+    },
+    "payment": {
+      "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+      "block": "5",
+      "blockHash": "0xa1964996b0170651382cc44ef1a7c55a45641e5ea38af01a9bbd0c70df103beb",
+      "recovered": true
+    },
+    "task": {
+      "task": "0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6",
+      "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+      "content": "0x7ebb687c33f938da54bdf08f0caecdc13630615be6907b03eca9e9fb44c34c4a"
+    },
+    "attestation": "0xb7d451462d26f65f51b19d0534edb4396e612863327d4bf82f458560e58317e465d16dde1d300007c81bef1572f6783f1fe946a5e36c470e93eb024a0dd046391b",
+    "attempts": 2,
+    "answer": "The transfer summary shows that 12.5 USDC was sent from address 0x8296...E62D to 0x6D94...fa38, with one route involving 12,500,000 microUSDC. This transfer amount is distinct from any service fee, which is not included in the provided report.",
+    "decision": {
+      "tool": "transfer_summary",
+      "content": "",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "trace": {
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "created": "2026-11-21T11:12:39.6788651Z",
+        "inputTokens": 314,
+        "outputTokens": 16,
+        "durationMs": 703,
+        "content": "",
+        "toolCalls": [
+          {
+            "id": "jQ4B4GEdlMyOIiBsfdf21QPNVz2rqlZ0",
+            "function": {
+              "index": 0,
+              "name": "transfer_summary",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    }
+  },
+  "unlocked": {
+    "network": 31337,
+    "wallet": "0x9491b7dbb64d78d097d5e3456a9419e5cf4ae7b4",
+    "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+    "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+    "merchant": "0x2b16811162Bab03b773B98Ef356D1A502e48A3F9",
+    "token": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+    "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+    "subject": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+    "block": "5",
+    "blockHash": "0xa1964996b0170651382cc44ef1a7c55a45641e5ea38af01a9bbd0c70df103beb",
+    "unit": "micro-USDC",
+    "initial": "1000",
+    "afterSummary": "5000",
+    "productsInScope": [
+      "transfer_summary",
+      "transfer_audit"
+    ],
+    "hardLimit": "6000",
+    "perCall": "5000",
+    "expires": "1795263160",
+    "revoked": false,
+    "reviewLimit": "6000",
+    "currentLimit": "6000",
+    "spent": "1000",
+    "available": "5000",
+    "tokenBalance": "9000",
+    "spendableNow": "5000",
+    "lifecycle": [
+      {
+        "event": "Authorized",
+        "block": "3",
+        "transaction": "0x52200ed49e303a603fcc6f69793dd6d7da62a26973ac99902d9e07814602d891",
+        "fields": {
+          "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+          "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "subjectTx": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75"
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "product": "transfer_summary",
+        "nonce": "0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6",
+        "fee": "1000",
+        "paid": true,
+        "payment": {
+          "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+          "block": "5",
+          "blockHash": "0xa1964996b0170651382cc44ef1a7c55a45641e5ea38af01a9bbd0c70df103beb"
+        }
+      },
+      {
+        "product": "transfer_audit",
+        "nonce": "0xc68a59a8f5ecf4d993ed8a2da11108f9d143d53d74a5ddaddbfcd1af5c998024",
+        "fee": "5000",
+        "paid": false,
+        "payment": null
+      }
+    ]
+  },
+  "detailed": {
+    "state": "delivered",
+    "data": {
+      "version": 2,
+      "report": "transfer_audit",
+      "subjectTransaction": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+      "chainId": 31337,
+      "tokenContract": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+      "block": "2",
+      "blockHash": "0x79215383376b4e538939dacca25dfe5a70f035578ad5593927daec3f5598c708",
+      "transferCount": 1,
+      "routes": [
+        {
+          "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "count": 1,
+          "totalMicroUSDC": "12500000"
+        }
+      ],
+      "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+      "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+      "transferredUSDC": "12.5",
+      "logIndex": 0,
+      "transfers": [
+        {
+          "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "amountMicroUSDC": "12500000",
+          "logIndex": 0
+        }
+      ],
+      "timestamp": "1795259560",
+      "execution": {
+        "submitter": "0x8296f230d1e30922f03031f872f6b1137af2e62d",
+        "calledContract": "0xc6e78f9e01c051d171a36c4bb246eae3716ae703",
+        "gasUsed": "51248"
+      },
+      "checks": [
+        "Successful transaction receipt",
+        "Transfer events scoped to the authorized USDC contract and ordered by log index"
+      ]
+    },
+    "payment": {
+      "transaction": "0xc44793b8a74bb154e4da8f84c003dc8787388b6caff2aa3024ecf3af1cbc6fec",
+      "block": "8",
+      "blockHash": "0x2d5907b5bffe24c1aa0fdd5f0994cc02fcb696c51aa4ae892b07aa3f5891b861",
+      "recovered": false
+    },
+    "task": {
+      "task": "0xc68a59a8f5ecf4d993ed8a2da11108f9d143d53d74a5ddaddbfcd1af5c998024",
+      "transaction": "0xc44793b8a74bb154e4da8f84c003dc8787388b6caff2aa3024ecf3af1cbc6fec",
+      "content": "0xbb58449cf635e60076e5094e4a14930c856a51294f3c5e6859a779a3422a3b44"
+    },
+    "attestation": "0x4dd8165e96787c2a803d3aef15f9db5a377193a62f12b6ab7a2aeebbc57826c107b79cd5b4169ae507a374b7b1ad688776233533702d91423ee2cff73e93c9af1c",
+    "attempts": 1,
+    "answer": "The report analyzes a single USDC transfer from address 0x8296...e62D to 0x6D94...fa38, where 12.5 USDC (12,500,000 microUSDC) was transferred, verified through the USDC token contract at 0xc6e7...e703. The service fee is not included in this report; the transaction details, including gas usage and block confirmation, are part of the audit but do not represent a fee charged to the user.",
+    "decision": {
+      "tool": "transfer_audit",
+      "content": "",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "trace": {
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "created": "2026-11-21T11:12:41.1855599Z",
+        "inputTokens": 315,
+        "outputTokens": 16,
+        "durationMs": 259,
+        "content": "",
+        "toolCalls": [
+          {
+            "id": "J6W2sgqQCFDr1VTDkm6M3ctZeUwCQS5Q",
+            "function": {
+              "index": 0,
+              "name": "transfer_audit",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    }
+  },
+  "retrieved": {
+    "state": "delivered",
+    "data": {
+      "version": 2,
+      "report": "transfer_summary",
+      "subjectTransaction": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+      "chainId": 31337,
+      "tokenContract": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+      "block": "2",
+      "blockHash": "0x79215383376b4e538939dacca25dfe5a70f035578ad5593927daec3f5598c708",
+      "transferCount": 1,
+      "routes": [
+        {
+          "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "count": 1,
+          "totalMicroUSDC": "12500000"
+        }
+      ],
+      "from": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+      "to": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+      "transferredUSDC": "12.5",
+      "logIndex": 0
+    },
+    "payment": {
+      "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+      "block": "5",
+      "blockHash": "0xa1964996b0170651382cc44ef1a7c55a45641e5ea38af01a9bbd0c70df103beb",
+      "recovered": true
+    },
+    "task": {
+      "task": "0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6",
+      "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+      "content": "0x7ebb687c33f938da54bdf08f0caecdc13630615be6907b03eca9e9fb44c34c4a"
+    },
+    "attestation": "0xb7d451462d26f65f51b19d0534edb4396e612863327d4bf82f458560e58317e465d16dde1d300007c81bef1572f6783f1fe946a5e36c470e93eb024a0dd046391b",
+    "attempts": 1,
+    "answer": "The transfer summary shows that 12.5 USDC was sent from address 0x8296...E62D to 0x6D94...fa38, with one route involving 12,500,000 microUSDC. This transfer amount is distinct from any service fee, which is not included in the provided report.",
+    "decision": {
+      "tool": "transfer_summary",
+      "content": "",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "trace": {
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "created": "2026-11-21T11:12:39.6788651Z",
+        "inputTokens": 314,
+        "outputTokens": 16,
+        "durationMs": 703,
+        "content": "",
+        "toolCalls": [
+          {
+            "id": "jQ4B4GEdlMyOIiBsfdf21QPNVz2rqlZ0",
+            "function": {
+              "index": 0,
+              "name": "transfer_summary",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    }
+  },
+  "final": {
+    "network": 31337,
+    "wallet": "0x9491b7dbb64d78d097d5e3456a9419e5cf4ae7b4",
+    "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+    "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+    "merchant": "0x2b16811162Bab03b773B98Ef356D1A502e48A3F9",
+    "token": "0xc6e78F9e01C051D171a36c4BB246EAE3716AE703",
+    "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+    "subject": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75",
+    "block": "9",
+    "blockHash": "0xaf39d8988a070f145bdd071bc91068f3523150bcec4fd9f9fe8f041936e116d6",
+    "unit": "micro-USDC",
+    "initial": "1000",
+    "afterSummary": "5000",
+    "productsInScope": [
+      "transfer_summary",
+      "transfer_audit"
+    ],
+    "hardLimit": "6000",
+    "perCall": "5000",
+    "expires": "1795263160",
+    "revoked": true,
+    "reviewLimit": "6000",
+    "currentLimit": "6000",
+    "spent": "6000",
+    "available": "0",
+    "tokenBalance": "4000",
+    "spendableNow": "0",
+    "lifecycle": [
+      {
+        "event": "Authorized",
+        "block": "3",
+        "transaction": "0x52200ed49e303a603fcc6f69793dd6d7da62a26973ac99902d9e07814602d891",
+        "fields": {
+          "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479",
+          "principal": "0x8296f230d1e30922F03031F872F6b1137af2E62D",
+          "agent": "0x6D9470d617bc41c4fd5e54195e3706F50955fa38",
+          "subjectTx": "0x3890c461b1a35da82ba19577e0767444fff964c1e77922c59d475fb971c4ef75"
+        }
+      },
+      {
+        "event": "BudgetReviewed",
+        "block": "6",
+        "transaction": "0x01b3ef9b29e127c56174929f7f1327d33ed8572b9e33a6a9b4eb95fc4d03e5f9",
+        "fields": {
+          "previous": "6000",
+          "current": "2000"
+        }
+      },
+      {
+        "event": "BudgetReviewed",
+        "block": "7",
+        "transaction": "0x5f1c9350fc2c61682daf62bc3166a29e84253c5eaa1bf4aa68fc1dd41b99aa27",
+        "fields": {
+          "previous": "2000",
+          "current": "6000"
+        }
+      },
+      {
+        "event": "Revoked",
+        "block": "9",
+        "transaction": "0x31a367836f0a6721b15c42f9942fede74a2c81e5098d73bc34cd62d31d0c4dfe",
+        "fields": {
+          "intent": "0xf98c47970c6d020b85ee3fca7e808484629562e675c6e04707e5334555f6c479"
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "product": "transfer_summary",
+        "nonce": "0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6",
+        "fee": "1000",
+        "paid": true,
+        "payment": {
+          "transaction": "0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb",
+          "block": "5",
+          "blockHash": "0xa1964996b0170651382cc44ef1a7c55a45641e5ea38af01a9bbd0c70df103beb"
+        }
+      },
+      {
+        "product": "transfer_audit",
+        "nonce": "0xc68a59a8f5ecf4d993ed8a2da11108f9d143d53d74a5ddaddbfcd1af5c998024",
+        "fee": "5000",
+        "paid": true,
+        "payment": {
+          "transaction": "0xc44793b8a74bb154e4da8f84c003dc8787388b6caff2aa3024ecf3af1cbc6fec",
+          "block": "8",
+          "blockHash": "0x2d5907b5bffe24c1aa0fdd5f0994cc02fcb696c51aa4ae892b07aa3f5891b861"
+        }
+      }
+    ]
+  },
+  "history": [
+    {
+      "seq": 1,
+      "id": "triage",
+      "at": 1795259559,
+      "state": "decision",
+      "detail": "{\"tool\":\"transfer_summary\",\"model\":\"boundpay-qwen3-4b:2507-q4km\"}"
+    },
+    {
+      "seq": 2,
+      "id": "triage",
+      "at": 1795259559,
+      "state": "retrieved",
+      "detail": "{\"task\":\"0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6\",\"transaction\":\"0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb\",\"content\":\"0x7ebb687c33f938da54bdf08f0caecdc13630615be6907b03eca9e9fb44c34c4a\",\"attestation\":\"0xb7d451462d26f65f51b19d0534edb4396e612863327d4bf82f458560e58317e465d16dde1d300007c81bef1572f6783f1fe946a5e36c470e93eb024a0dd046391b\",\"attempts\":2}"
+    },
+    {
+      "seq": 3,
+      "id": "escalate",
+      "at": 1795259561,
+      "state": "decision",
+      "detail": "{\"tool\":\"transfer_audit\",\"model\":\"boundpay-qwen3-4b:2507-q4km\"}"
+    },
+    {
+      "seq": 4,
+      "id": "escalate",
+      "at": 1795259561,
+      "state": "purchase_error",
+      "detail": "\"onchain_policy_declined:owner_review_limit\""
+    },
+    {
+      "seq": 5,
+      "id": "escalate",
+      "at": 1795259561,
+      "state": "decision",
+      "detail": "{\"tool\":\"transfer_audit\",\"model\":\"boundpay-qwen3-4b:2507-q4km\"}"
+    },
+    {
+      "seq": 6,
+      "id": "escalate",
+      "at": 1795259561,
+      "state": "paid",
+      "detail": "{\"task\":\"0xc68a59a8f5ecf4d993ed8a2da11108f9d143d53d74a5ddaddbfcd1af5c998024\",\"transaction\":\"0xc44793b8a74bb154e4da8f84c003dc8787388b6caff2aa3024ecf3af1cbc6fec\",\"content\":\"0xbb58449cf635e60076e5094e4a14930c856a51294f3c5e6859a779a3422a3b44\",\"attestation\":\"0x4dd8165e96787c2a803d3aef15f9db5a377193a62f12b6ab7a2aeebbc57826c107b79cd5b4169ae507a374b7b1ad688776233533702d91423ee2cff73e93c9af1c\",\"attempts\":1}"
+    },
+    {
+      "seq": 7,
+      "id": "triage",
+      "at": 1795259562,
+      "state": "decision",
+      "detail": "{\"tool\":\"transfer_summary\",\"model\":\"boundpay-qwen3-4b:2507-q4km\"}"
+    },
+    {
+      "seq": 8,
+      "id": "triage",
+      "at": 1795259562,
+      "state": "retrieved",
+      "detail": "{\"task\":\"0x82e7a4b4b3d8bd767e87bc937208e94c8e0b89edf0c42a60fa29ebf18c8075d6\",\"transaction\":\"0x3e457c37e271f259a6dc6c2905ddb58eb7a502bf8c00b70b52333f953444c9fb\",\"content\":\"0x7ebb687c33f938da54bdf08f0caecdc13630615be6907b03eca9e9fb44c34c4a\",\"attestation\":\"0xb7d451462d26f65f51b19d0534edb4396e612863327d4bf82f458560e58317e465d16dde1d300007c81bef1572f6783f1fe946a5e36c470e93eb024a0dd046391b\",\"attempts\":1}"
+    }
+  ]
+}

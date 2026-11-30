@@ -1,0 +1,14 @@
+{
+  "network": "Base Sepolia",
+  "chainId": 84532,
+  "checkedAt": "2026-11-22T10:42:50.585Z",
+  "finalizedBlock": "62107179",
+  "blockHash": "0x5e9fa75c64e9ce7d5b87faa4a7ca5b13342977d614b48a3edc861b6d6c8cf6a0",
+  "principal": "0xB7d523dB133E85976Dc8Bd565Fb5630E04A6104C",
+  "principalTestEthWei": "0",
+  "payer": "0xAd5411Dc8022ee613f809293fAa3727ca24DA6ec",
+  "payerTestUsdcMicro": "0",
+  "requiredTestUsdcMicro": "7000",
+  "status": "awaiting_test_funding",
+  "publicV2Deployments": []
+}

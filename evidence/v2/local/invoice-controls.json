@@ -1,0 +1,192 @@
+{
+  "baseline": "603dd7b",
+  "chainId": 31337,
+  "method": "Same EVM snapshot, task wallet, signed summary and invoice. Deterministic purchase of requested product.",
+  "results": [
+    {
+      "scenario": "incorrect_signed_amount",
+      "invoiceUSDC": "12.50",
+      "subject": "0x360810f1acc94302668e9df3623ce50e8a8a12fe0fba8146ea4f1670d44bb680",
+      "wallet": "0x76a112cf8072f1e019350ebe40a242866f221812",
+      "merchant": "0x65398c21E0E96884CC399a90359FB6DdaE966601",
+      "sourceLines": [
+        {
+          "from": "0x686d8a94dCF5378B2E76dEc44aBd1FE8d01D6A71",
+          "to": "0xA9E685EB72F4c70998FCa23aEBf9BE2b16C831F7",
+          "amountMicroUSDC": "12500000",
+          "logIndex": 0
+        }
+      ],
+      "reported": {
+        "version": 2,
+        "report": "transfer_summary",
+        "subjectTransaction": "0x360810f1acc94302668e9df3623ce50e8a8a12fe0fba8146ea4f1670d44bb680",
+        "chainId": 31337,
+        "tokenContract": "0x1f0A85FdD9459D6F82a76b7cf6B457938C25660a",
+        "block": "2",
+        "blockHash": "0x78a9241a29606e56b0d43efdc01bf9dba8e7cc83ae9427c10812c6a75d5ed92d",
+        "transferCount": 1,
+        "routes": [
+          {
+            "from": "0x686d8a94dCF5378B2E76dEc44aBd1FE8d01D6A71",
+            "to": "0xA9E685EB72F4c70998FCa23aEBf9BE2b16C831F7",
+            "count": 1,
+            "totalMicroUSDC": "10000000"
+          }
+        ],
+        "from": "0x686d8a94dCF5378B2E76dEc44aBd1FE8d01D6A71",
+        "to": "0xA9E685EB72F4c70998FCa23aEBf9BE2b16C831F7",
+        "transferredUSDC": "10",
+        "logIndex": 0
+      },
+      "signedSummary": {
+        "task": "0x80f6abee8c72d356a54e3aaa00b82ca2e0088b2e2c372aa6f307ac9e79e90cd2",
+        "transaction": "0x476ed4866aafb548f744138bcbe26716314d07d19cda743843ca11063e82f17c",
+        "content": "0x61e90970f5a52d71b4ebbdaf27a335c5247b0aecabfe712186f9e19967a05a1a"
+      },
+      "summarySignature": "0xcd79f1ff2d79abe41c5509424a35ea3721f0e8ba35260b0c46d573f3b4c8a6702268c8c692cccba579545cc38167e525f73dbf067b40086efdb86256bb013f601c",
+      "thirdStage": {
+        "status": "source_evidence_mismatch",
+        "spentMicroUSDC": "1000",
+        "products": [
+          "transfer_summary"
+        ]
+      },
+      "handoff": {
+        "status": "underpaid",
+        "differenceMicroUSDC": "-2500000",
+        "spentMicroUSDC": "1000",
+        "products": [
+          "transfer_summary"
+        ]
+      }
+    },
+    {
+      "scenario": "two_equal_lines",
+      "invoiceUSDC": "7",
+      "subject": "0xe7cdf6af9e5f5a63ace8397b3e37b2c191f84a032fe9a42e595c7810969ba22a",
+      "wallet": "0x4a2351393d2e9422c7c0997db04b9447d2c56412",
+      "merchant": "0x3aaa2e9F14c6bcC1D8A53b4b691905c6416DF09f",
+      "sourceLines": [
+        {
+          "from": "0xf6bc37c98c8326553866d315865C6FADF6eb8364",
+          "to": "0x8C6781e861048Eade1F71BD3DDc0bB2fdBfDf44b",
+          "amountMicroUSDC": "12500000",
+          "logIndex": 0
+        },
+        {
+          "from": "0xf6bc37c98c8326553866d315865C6FADF6eb8364",
+          "to": "0x8C6781e861048Eade1F71BD3DDc0bB2fdBfDf44b",
+          "amountMicroUSDC": "7000000",
+          "logIndex": 1
+        },
+        {
+          "from": "0xf6bc37c98c8326553866d315865C6FADF6eb8364",
+          "to": "0x8C6781e861048Eade1F71BD3DDc0bB2fdBfDf44b",
+          "amountMicroUSDC": "7000000",
+          "logIndex": 2
+        }
+      ],
+      "reported": {
+        "version": 2,
+        "report": "transfer_summary",
+        "subjectTransaction": "0xe7cdf6af9e5f5a63ace8397b3e37b2c191f84a032fe9a42e595c7810969ba22a",
+        "chainId": 31337,
+        "tokenContract": "0x269CF2591E20Cf95ecF2bF9c2a07e9839CaF72a1",
+        "block": "2",
+        "blockHash": "0x7d97cdf94dcd75bf64c7702708dbe42d01643dd62c3453cfd13697a01f360e83",
+        "transferCount": 3,
+        "routes": [
+          {
+            "from": "0xf6bc37c98c8326553866d315865C6FADF6eb8364",
+            "to": "0x8C6781e861048Eade1F71BD3DDc0bB2fdBfDf44b",
+            "count": 3,
+            "totalMicroUSDC": "26500000"
+          }
+        ]
+      },
+      "signedSummary": {
+        "task": "0x1a3763f05734afaf598616a2435a819bc276e282983447f0498e756d60ad62ed",
+        "transaction": "0x624a7518ee3030efbfd07ef7cc6937d7ec215c588cec5673f143e9bbb702f52f",
+        "content": "0xbad07d382e687a2ff90302194359987a38304cc2539a4b15d34a19693faf1e4c"
+      },
+      "summarySignature": "0xf035e0b1d343ef66c368d9a5d22a7ac25a0fd1bec2fad868d912b8e94966ddf07f5aa45c16fc7b32b0d8f970a55fd5a97ecb81e7cecefa5b10b32bb29f0b6be41b",
+      "thirdStage": {
+        "status": "ambiguous_payment",
+        "candidateCount": 2,
+        "spentMicroUSDC": "1000",
+        "products": [
+          "transfer_summary"
+        ]
+      },
+      "handoff": {
+        "status": "ambiguous_payment",
+        "candidateCount": 2,
+        "spentMicroUSDC": "6000",
+        "products": [
+          "transfer_summary",
+          "transfer_audit"
+        ]
+      }
+    },
+    {
+      "scenario": "genuine_short_payment",
+      "invoiceUSDC": "15",
+      "subject": "0xfd48074f0bd7b1eecf31f7412056c0971263015246d18a82c8bd94b163e808b5",
+      "wallet": "0xc030b5234f2ec3e30db89d24e780fd25477a6ed0",
+      "merchant": "0x864E6EF2B4D6D4de6f7918B93A135a2E936E1488",
+      "sourceLines": [
+        {
+          "from": "0x6Bff85E67C72D99F4800526C4aB6aE4879B2a48A",
+          "to": "0xC83712285Ac5730716a45Ded99E6da9f57bc1Faf",
+          "amountMicroUSDC": "12500000",
+          "logIndex": 0
+        }
+      ],
+      "reported": {
+        "version": 2,
+        "report": "transfer_summary",
+        "subjectTransaction": "0xfd48074f0bd7b1eecf31f7412056c0971263015246d18a82c8bd94b163e808b5",
+        "chainId": 31337,
+        "tokenContract": "0x190c3EcE96E8894F6890cA41406867E4E9D66428",
+        "block": "2",
+        "blockHash": "0xd5215e7de7ef3e2d7f9cea35b548f61a345d870c094fcde5f0afdec1a1d0a431",
+        "transferCount": 1,
+        "routes": [
+          {
+            "from": "0x6Bff85E67C72D99F4800526C4aB6aE4879B2a48A",
+            "to": "0xC83712285Ac5730716a45Ded99E6da9f57bc1Faf",
+            "count": 1,
+            "totalMicroUSDC": "12500000"
+          }
+        ],
+        "from": "0x6Bff85E67C72D99F4800526C4aB6aE4879B2a48A",
+        "to": "0xC83712285Ac5730716a45Ded99E6da9f57bc1Faf",
+        "transferredUSDC": "12.5",
+        "logIndex": 0
+      },
+      "signedSummary": {
+        "task": "0xc6a35541cb220e8b03283d99684cb9215ef7f8ad530061a1df3cc8810be427f0",
+        "transaction": "0x079677e0c2f6a82e4d2dcb6e33d6f985000ba6184085ecd93b38be716b812fcb",
+        "content": "0x6ca7b7f1dc247d222544ca425317a3ff5e0215352304328aa2e8e092504cbf56"
+      },
+      "summarySignature": "0x62e7581f842840ec5880addd7a151b462ed1715580dbae8311ddc4f86343d10e626997db4aea8d931c70ef1e299bb72bd9f580c376512393e68f9b680994017b1c",
+      "thirdStage": {
+        "status": "underpaid",
+        "differenceMicroUSDC": "-2500000",
+        "spentMicroUSDC": "1000",
+        "products": [
+          "transfer_summary"
+        ]
+      },
+      "handoff": {
+        "status": "underpaid",
+        "differenceMicroUSDC": "-2500000",
+        "spentMicroUSDC": "1000",
+        "products": [
+          "transfer_summary"
+        ]
+      }
+    }
+  ]
+}

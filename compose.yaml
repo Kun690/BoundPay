@@ -1,0 +1,31 @@
+services:
+  merchant:
+    build: .
+    read_only: true
+    user: node
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    ports:
+      - "127.0.0.1:4702:4702"
+    environment:
+      BASE_SEPOLIA_RPC: ${BASE_SEPOLIA_RPC:-https://sepolia.base.org}
+      CASE_DELIVERY_DB: /var/lib/boundpay/deliveries.sqlite
+    volumes:
+      - merchant-deliveries:/var/lib/boundpay
+      - type: bind
+        source: ./.boundpay/case-sepolia/manifest.json
+        target: /app/.boundpay/case-sepolia/manifest.json
+        read_only: true
+        bind: { create_host_path: false }
+      - type: bind
+        source: ./.boundpay/sepolia/public.json
+        target: /app/.boundpay/sepolia/public.json
+        read_only: true
+        bind: { create_host_path: false }
+      - type: bind
+        source: ./.boundpay/sepolia/merchant/key.json
+        target: /run/secrets/merchant.json
+        read_only: true
+        bind: { create_host_path: false }
+volumes:
+  merchant-deliveries:

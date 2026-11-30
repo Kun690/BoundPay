@@ -1,0 +1,294 @@
+{
+  "invoiceEnvironment": "Local Hardhat EVM; test USDC; sample invoices",
+  "policyEnvironment": "ephemeral local Hardhat EVM",
+  "cases": [
+    {
+      "kind": "invoice",
+      "label": "INV-DIRECT-103",
+      "network": 31337,
+      "principal": "0x7B7684E177597FA1C24447e177BA3ca8B35207D2",
+      "merchant": "0xF20d1a74224F2276Db435c77Fc8abFe9DfF8c85A",
+      "wallet": "0xcd05ff063b5b2b6dcd1c3e3d8716883450f63b46",
+      "subject": "0xc575b628c37472ac335b40f7cc8f3891aa0d6dc23cafec81cc3206783a82f3b7",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "payments": [
+        {
+          "product": "transfer_summary",
+          "transaction": "0xf1c36d20b3527e4d20fe20bcbd4ead093d52c027ed7b5fd61088e4053b751a64",
+          "nonce": "0xe17f3730ce8fcb13775063fa78590510ffbfcb2152bc7b919b9156637dbd4f1b",
+          "feeMicroUSDC": "1000",
+          "contentHash": "0xc2ce7a156b6cff65e8db8888ab3bb24768afcae6bb3df5f9dd8908289c221ad1",
+          "block": "85",
+          "blockHash": "0xc5743764e4d3d851176a9c32f8e917ac2493e6ce481dbaed7e5049d055b176b5",
+          "attempts": 2,
+          "recovered": true,
+          "merchantSignature": "0xeaea621f569ff8ad59c3130571534d18dee99f4526acbc9e436dc6842342a1083ff7f855be765c953e735f19e805fc0fc56d034c1bef8d0558d6ab78861c2f4b1c"
+        }
+      ],
+      "actions": [
+        {
+          "event": "invoice",
+          "reference": "INV-DIRECT-103",
+          "status": "matched",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0xf1c36d20b3527e4d20fe20bcbd4ead093d52c027ed7b5fd61088e4053b751a64"
+          ],
+          "firstUseMicroUSDC": "1000",
+          "expectedUSDC": "12.50",
+          "receivedUSDC": "12.5"
+        },
+        {
+          "event": "restart",
+          "reference": "INV-DIRECT-103",
+          "status": "matched",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0xf1c36d20b3527e4d20fe20bcbd4ead093d52c027ed7b5fd61088e4053b751a64"
+          ],
+          "firstUseMicroUSDC": "0",
+          "expectedUSDC": "12.50",
+          "receivedUSDC": "12.5"
+        },
+        {
+          "event": "duplicate",
+          "reference": "INV-DIRECT-103-COPY",
+          "status": "already_allocated",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0xf1c36d20b3527e4d20fe20bcbd4ead093d52c027ed7b5fd61088e4053b751a64"
+          ],
+          "firstUseMicroUSDC": "0"
+        },
+        {
+          "event": "additional",
+          "reference": "INV-SHORT-106",
+          "status": "underpaid",
+          "logIndex": null,
+          "reason": null,
+          "payments": [
+            "0xf1c36d20b3527e4d20fe20bcbd4ead093d52c027ed7b5fd61088e4053b751a64"
+          ],
+          "firstUseMicroUSDC": "0",
+          "differenceMicroUSDC": "-2500000",
+          "receivedUSDC": "12.5",
+          "expectedUSDC": "15"
+        }
+      ],
+      "spentMicroUSDC": "1000"
+    },
+    {
+      "kind": "invoice",
+      "label": "INV-BATCH-104",
+      "network": 31337,
+      "principal": "0x3Ba6A299c5AA21e81CfBD69eEC48c708185715E6",
+      "merchant": "0xC338b5Db359a67beB137B0925fd1a31426240aBE",
+      "wallet": "0x0e8f721962164b79943cbf5652f040fbfddbc8ee",
+      "subject": "0x68b439b0fa3c7f2455dd8118d0870e99939a380210bea8da7d96072888086765",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "payments": [
+        {
+          "product": "transfer_summary",
+          "transaction": "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7",
+          "nonce": "0x8b335a8b75b812ccf9d882ac7f0b7aec2da3db2e43b8f951f21826df1865aede",
+          "feeMicroUSDC": "1000",
+          "contentHash": "0x36652dc81907306d26b4ac05952a7d60c454add1ca04a84f4e61fd34ddeb9a9b",
+          "block": "85",
+          "blockHash": "0x734e5f3f642456f59185b4c22496e8134e5805e483c30b8bb752e6ea72282026",
+          "attempts": 2,
+          "recovered": true,
+          "merchantSignature": "0x50e09d1bc843af14aee8b480d1a402dadf4d905b070fccab81b22d5405c099b60d364088d3557f20091efb8f5d87da437707dbdc7e5027a7f9757398071effc41b"
+        },
+        {
+          "product": "transfer_audit",
+          "transaction": "0x58726873876769b2f597afb0b952bdd2c548b171db50c2bded6b0abd9f24813d",
+          "nonce": "0x04b1d9e12026ca51cd409cc0285c990a7814e947501186979aa0e67f24c7e871",
+          "feeMicroUSDC": "5000",
+          "contentHash": "0x0d7177aa6f9321f46f947b6c2a2e8d71b680c13aadd5981233b21ef9082d2c49",
+          "block": "86",
+          "blockHash": "0xf2a2afc4c3a1f6e656ecfa38dc29169f1db4f1a65a8b17e8b0d18cda992376a1",
+          "attempts": 1,
+          "recovered": false,
+          "merchantSignature": "0xe60172234dfc6eb2933b7324fe1a3cfd08ad4d26812aa25530a503b190dfcecf334e973f32fe39664d60ba044db2e74d68317518a127de67d6203dcfc363f4f41c"
+        }
+      ],
+      "actions": [
+        {
+          "event": "review",
+          "reference": "INV-BATCH-HOLD",
+          "status": "manual_review",
+          "logIndex": null,
+          "reason": "agent_requested_clarification",
+          "payments": [
+            "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7"
+          ],
+          "firstUseMicroUSDC": "1000"
+        },
+        {
+          "event": "invoice",
+          "reference": "INV-BATCH-104",
+          "status": "matched",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7",
+            "0x58726873876769b2f597afb0b952bdd2c548b171db50c2bded6b0abd9f24813d"
+          ],
+          "firstUseMicroUSDC": "5000",
+          "expectedUSDC": "12.50",
+          "receivedUSDC": "12.5"
+        },
+        {
+          "event": "restart",
+          "reference": "INV-BATCH-104",
+          "status": "matched",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7",
+            "0x58726873876769b2f597afb0b952bdd2c548b171db50c2bded6b0abd9f24813d"
+          ],
+          "firstUseMicroUSDC": "0",
+          "expectedUSDC": "12.50",
+          "receivedUSDC": "12.5"
+        },
+        {
+          "event": "duplicate",
+          "reference": "INV-BATCH-104-COPY",
+          "status": "already_allocated",
+          "logIndex": 0,
+          "reason": null,
+          "payments": [
+            "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7",
+            "0x58726873876769b2f597afb0b952bdd2c548b171db50c2bded6b0abd9f24813d"
+          ],
+          "firstUseMicroUSDC": "0"
+        },
+        {
+          "event": "additional",
+          "reference": "INV-BATCH-105",
+          "status": "matched",
+          "logIndex": 1,
+          "reason": null,
+          "payments": [
+            "0x521712cdc3b8d9056303fb5b66c4fa1e3e84f59cb21007d04996333a3a92cff7",
+            "0x58726873876769b2f597afb0b952bdd2c548b171db50c2bded6b0abd9f24813d"
+          ],
+          "firstUseMicroUSDC": "0",
+          "receivedUSDC": "7",
+          "expectedUSDC": "7"
+        }
+      ],
+      "spentMicroUSDC": "6000"
+    },
+    {
+      "kind": "policy",
+      "label": "链上授权与恢复",
+      "model": "boundpay-qwen3-4b:2507-q4km",
+      "network": 31337,
+      "wallet": "0x0b72b042c01a4f70aa47c429719089c8334bf59f",
+      "principal": "0x4E61e1C274B86b441DD9C8723ead92A0b69C930f",
+      "merchant": "0xDf046133Ff4Fc0861a4d70d2E7d12c2151418B5B",
+      "subject": "0x7c66e2dd975b06648f1eb3557404097de623af8010db307b3a2869e374e49657",
+      "payments": [
+        {
+          "product": "transfer_summary",
+          "transaction": "0x848d5d6ccf2aedfa9a3b5e3ea50b026a57ee85865dce6f95ec47e26c102d4cc0",
+          "nonce": "0xa72672ea58994e44a7b64bcabff10e4347cfc015138fc4558bdde3692489637e",
+          "feeMicroUSDC": "1000",
+          "contentHash": "0x6f4abb0a54381992fd69614e6b189811f33b26b7c7842e53e2487988070813b2",
+          "block": "5",
+          "blockHash": "0x06a3dc4bd170344d1ea6a0945f09913c0ff61449a3ce608ab1355a2836838d48",
+          "attempts": 2,
+          "recovered": true,
+          "merchantSignature": "0x7a54c30560e6ccd4eeb76e38f5b32b42328e0872d2d9aaff2319deaea3791cdd252050ab35c3a72921f63cdf64c7340361860e1ea909be6d63c8ba9d9057d9951c"
+        },
+        {
+          "product": "transfer_audit",
+          "transaction": "0x60bd23cf61b79da2b60dd7fff0bfe44d67cc1a49554bc13473f2a8b1ebfc85a6",
+          "nonce": "0xa22e1354c52430466436437df31ee0b7df4a0896a0b2f52bca5206d7d478ed0d",
+          "feeMicroUSDC": "5000",
+          "contentHash": "0x0e6b7285096ed064da0aa024e2cb8ff49a5b8fe671bb95a44f033c73ae56c712",
+          "block": "8",
+          "blockHash": "0x270e9b513626732d3b594c15c0f7bfabf439e53e5a1a27bd11735ff5b58fe0db",
+          "attempts": 1,
+          "recovered": false,
+          "merchantSignature": "0xa97c4a865bacda148a795f8137842711138a3f9b716262efb6f6b4a365e3e828406812a5cdeb9c01f073b35dcf78a77ad4c8ff7e9ece76f70e6cb3a804ebb1f11b"
+        }
+      ],
+      "spentMicroUSDC": "6000",
+      "recovery": {
+        "attempts": 2,
+        "original": "0x848d5d6ccf2aedfa9a3b5e3ea50b026a57ee85865dce6f95ec47e26c102d4cc0",
+        "retrieved": "0x848d5d6ccf2aedfa9a3b5e3ea50b026a57ee85865dce6f95ec47e26c102d4cc0",
+        "initialAvailable": "1000",
+        "afterSummaryAvailable": "5000",
+        "afterSummarySpent": "1000",
+        "retryExtraMicroUSDC": "0",
+        "revoked": true,
+        "decisions": [
+          {
+            "order": "escalate",
+            "detail": "\"onchain_policy_declined:owner_review_limit\""
+          }
+        ],
+        "lifecycle": [
+          {
+            "event": "Authorized",
+            "block": "3",
+            "transaction": "0x9ce062bfaa90ee2a73f4500fcc01e907aed53c6812e8f5b029db15b73873611e",
+            "fields": {
+              "intent": "0x7319f37c72e584aedda037fd31a0c8b553a6112de676aa5ca5c3aa7beb0728e4",
+              "principal": "0x4E61e1C274B86b441DD9C8723ead92A0b69C930f",
+              "agent": "0xDbC875ED7b641F7C098E152Ddf9DbcBE1e04f5dB",
+              "subjectTx": "0x7c66e2dd975b06648f1eb3557404097de623af8010db307b3a2869e374e49657"
+            }
+          },
+          {
+            "event": "BudgetReviewed",
+            "block": "6",
+            "transaction": "0x0b80cc182e2ef2dae8f7bfcbd471c6fa6566c6fadef125f9f56aa06c25da533e",
+            "fields": {
+              "previous": "6000",
+              "current": "2000"
+            }
+          },
+          {
+            "event": "BudgetReviewed",
+            "block": "7",
+            "transaction": "0x3d3bf0be91e57ccecaca9698d4b14f7eb95bb784019c5a8a9b03b7c4d42af5af",
+            "fields": {
+              "previous": "2000",
+              "current": "6000"
+            }
+          },
+          {
+            "event": "Revoked",
+            "block": "9",
+            "transaction": "0x64a34de903add3decb6070ce8032aefd61f163240c6557b97f2dbf52229db07f",
+            "fields": {
+              "intent": "0x7319f37c72e584aedda037fd31a0c8b553a6112de676aa5ca5c3aa7beb0728e4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "settlementCount": 5,
+  "spentMicroUSDC": "13000",
+  "sources": [
+    {
+      "file": "invoice-demo-run.json",
+      "sha256": "f351b3310aa8652affa290213d017ceefcf8b40f47327b0a47375ddc907e84dd",
+      "kind": "invoice"
+    },
+    {
+      "file": "chain-demo-run.json",
+      "sha256": "d2982309d9a558174935f2d708f26f59fcb23425e89ada14179bad0bcb57f5a2",
+      "kind": "policy"
+    }
+  ]
+}

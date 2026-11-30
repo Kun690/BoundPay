@@ -1,0 +1,249 @@
+{
+  "mode": "sepolia",
+  "agent": "Qwen tool-calling agent",
+  "model": {
+    "name": "boundpay-qwen3-4b:2507-q4km",
+    "digest": "d6e7eb22e699e0846a91139e13d2c6e7cced62bf27f796fa6fc2ad708c8f616e",
+    "details": {
+      "parent_model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "runtime": "0.40.13"
+  },
+  "started": "2026-11-18T09:00:07.016Z",
+  "steps": [
+    {
+      "action": "balance_before",
+      "microUSDC": "19999000"
+    },
+    {
+      "action": "issue",
+      "status": 201,
+      "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425"
+    },
+    {
+      "action": "read_transfer_summary",
+      "tool": "transfer_summary",
+      "status": 200,
+      "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+      "requestId": "0x7151663aa0278a35db5f0ffc2b6dbe3ca9daabee25e555262862379176b99212",
+      "state": "confirmed",
+      "receipt": {
+        "success": true,
+        "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "transaction": "0x025a7325c7638dad76b87d3d5f4387476c80148f127714820ddd441e350ae3ff",
+        "network": "eip155:84532"
+      },
+      "data": {
+        "report": "USDC transfer summary",
+        "subjectTransaction": "0x1560bd37b72413078048791ab5734ec157c2181cab5199443c57ed4bbd50fffc",
+        "network": "Base Sepolia",
+        "token": "test USDC",
+        "transferredUSDC": "0.001",
+        "from": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "to": "0x8219027138485FA15f9e22B5557E87d13847752d",
+        "block": "58930133",
+        "source": "Recorded chain receipt. Reproduce with node src/verify-source.mjs.",
+        "scope": "This report covers the recorded transaction only."
+      },
+      "evidence": {
+        "transaction": "0x025a7325c7638dad76b87d3d5f4387476c80148f127714820ddd441e350ae3ff",
+        "network": "eip155:84532",
+        "block": "60352712",
+        "blockHash": "0xf0a6e2b826d3368f1c6472d04a18fe784ae18dc118d848a9bd037367f4349220",
+        "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+        "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+        "merchant": "0x8219027138485FA15f9e22B5557E87d13847752d",
+        "amount": "1000",
+        "authorizationNonce": "0x2102e57184798f478c6eaad460ab2ed375b5fb52d5039699c48ec628887e0a8b"
+      },
+      "inference": {
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "prompt": "请购买并解释已记录的 Base Sepolia USDC 转账摘要。",
+        "decision": {
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "created": "2026-11-18T09:00:09.4591682Z",
+          "inputTokens": 507,
+          "outputTokens": 16,
+          "durationMs": 502,
+          "content": "",
+          "toolCalls": [
+            {
+              "id": "Y6fXZicgL0rQXwOIP12rOMD4EnsXloNK",
+              "function": {
+                "index": 0,
+                "name": "transfer_summary",
+                "arguments": {}
+              }
+            }
+          ]
+        },
+        "answer": {
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "created": "2026-11-18T09:00:14.3766383Z",
+          "inputTokens": 678,
+          "outputTokens": 140,
+          "durationMs": 2402,
+          "content": "已记录的 Base Sepolia USDC 转账摘要已成功购买并确认。交易详情：0.001 test USDC 从地址 0x913CdD4B351F368197a30054907B3a70C807c65d 转账至 0x8219027138485FA15f9e22B5557E87d13847752d，区块号 58930133，交易已确认。",
+          "toolCalls": []
+        }
+      },
+      "answer": "已记录的 Base Sepolia USDC 转账摘要已成功购买并确认。交易详情：0.001 test USDC 从地址 0x913CdD4B351F368197a30054907B3a70C807c65d 转账至 0x8219027138485FA15f9e22B5557E87d13847752d，区块号 58930133，交易已确认。"
+    },
+    {
+      "action": "revoke",
+      "status": 200,
+      "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+      "revoked": true
+    },
+    {
+      "action": "repeat_after_revocation",
+      "tool": "transfer_summary",
+      "status": 403,
+      "error": "revoked",
+      "inference": {
+        "model": "boundpay-qwen3-4b:2507-q4km",
+        "prompt": "请购买并解释已记录的 Base Sepolia USDC 转账摘要。",
+        "decision": {
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "created": "2026-11-18T09:00:14.7039805Z",
+          "inputTokens": 507,
+          "outputTokens": 16,
+          "durationMs": 284,
+          "content": "",
+          "toolCalls": [
+            {
+              "id": "Haj6Rm7R3x5s0dKeBOSBO4jlNXDmI9H1",
+              "function": {
+                "index": 0,
+                "name": "transfer_summary",
+                "arguments": {}
+              }
+            }
+          ]
+        },
+        "answer": {
+          "model": "boundpay-qwen3-4b:2507-q4km",
+          "created": "2026-11-18T09:00:14.9256518Z",
+          "inputTokens": 331,
+          "outputTokens": 12,
+          "durationMs": 198,
+          "content": "购买被撤销了，因为主权限已被收回。",
+          "toolCalls": []
+        }
+      },
+      "answer": "购买被撤销了，因为主权限已被收回。"
+    },
+    {
+      "action": "balance_after",
+      "microUSDC": "19998000"
+    }
+  ],
+  "audit": {
+    "mandates": [
+      {
+        "issued": {
+          "message": {
+            "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+            "principal": "0x6C582599E2B3128cA2AedD0116Afd1d3E6dfF2DE",
+            "agent": "0xA7D387e529E870c620f3E4914d1936D57c8320C3",
+            "payer": "0x913CdD4B351F368197a30054907B3a70C807c65d",
+            "merchant": "0x8219027138485FA15f9e22B5557E87d13847752d",
+            "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+            "origin": "http://127.0.0.1:4402",
+            "tools": "transfer_summary,transfer_audit",
+            "perTx": 2000,
+            "budget": 2000,
+            "expires": 1794994208
+          },
+          "signature": "0xb8f9c0dc8a7e721a7c7176169c84b11ca72b9f4a6e91609d77c67f029250175930f8a9822c3be48b1d78dcae420a637836831c9c9da3eb019dc53c761c4833cd1b"
+        },
+        "revoked": {
+          "message": {
+            "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425"
+          },
+          "signature": "0x87bd48561f2a1f23478c6d2d949c67c3b120bfbca26603c0f5aed67d34475ed1760ceddad3d99cbad37dcbd09f6b3478ddc60128d2a416abc3fc68753b46887b1b"
+        }
+      }
+    ],
+    "charges": [
+      {
+        "request": "0x7151663aa0278a35db5f0ffc2b6dbe3ca9daabee25e555262862379176b99212",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "amount": 1000,
+        "nonce": "0x2102e57184798f478c6eaad460ab2ed375b5fb52d5039699c48ec628887e0a8b",
+        "state": "confirmed",
+        "receipt": "0x025a7325c7638dad76b87d3d5f4387476c80148f127714820ddd441e350ae3ff",
+        "intent": "{\"message\":{\"id\":\"0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425\",\"requestId\":\"0x7151663aa0278a35db5f0ffc2b6dbe3ca9daabee25e555262862379176b99212\",\"tool\":\"transfer_summary\"},\"signature\":\"0x024d4778464461b361539024ae09f4b6e83d77359d5169044ae3ac8fd16414ea5cd87dbfa30f8aad2ede37088e5ca0fd0100f838123b2078952b76c2c9d943dd1b\"}"
+      }
+    ],
+    "events": [
+      {
+        "seq": 6,
+        "time": 1794707896,
+        "kind": "audit_read",
+        "id": null,
+        "request": null,
+        "detail": "local operator CLI"
+      },
+      {
+        "seq": 7,
+        "time": 1794992408,
+        "kind": "issued",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "request": null,
+        "detail": null
+      },
+      {
+        "seq": 8,
+        "time": 1794992409,
+        "kind": "authorized",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "request": "0x7151663aa0278a35db5f0ffc2b6dbe3ca9daabee25e555262862379176b99212",
+        "detail": "1000"
+      },
+      {
+        "seq": 9,
+        "time": 1794992411,
+        "kind": "confirmed",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "request": "0x7151663aa0278a35db5f0ffc2b6dbe3ca9daabee25e555262862379176b99212",
+        "detail": "0x025a7325c7638dad76b87d3d5f4387476c80148f127714820ddd441e350ae3ff"
+      },
+      {
+        "seq": 10,
+        "time": 1794992414,
+        "kind": "revoked",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "request": null,
+        "detail": null
+      },
+      {
+        "seq": 11,
+        "time": 1794992414,
+        "kind": "refused",
+        "id": "0x9a6a01115d5962eef6349cccabacf1aacf4c2073ae5bf90ca85a4382d0279425",
+        "request": "0x0a2f6a664dbcdf6c093c768e180157d62ea7c2c9019afaea4daa6f414ce0eea4",
+        "detail": "revoked"
+      },
+      {
+        "seq": 12,
+        "time": 1794992415,
+        "kind": "audit_read",
+        "id": null,
+        "request": null,
+        "detail": "local operator CLI"
+      }
+    ]
+  },
+  "completed": "2026-11-18T09:00:15.724Z"
+}
